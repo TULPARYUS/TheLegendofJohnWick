@@ -1,0 +1,210 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #0c0c0c;
+  color: #eee;
+  scroll-behavior: smooth;
+}
+
+/*  Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: #111;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+h1 {
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  color: crimson;
+}
+
+nav a {
+  margin-left: 25px;
+  color: #bbb;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+nav a:hover {
+  color: crimson;
+}
+
+/* Hero - sadece GIF */
+#hero {
+  position: relative;
+  height: 90vh;
+  overflow: hidden;
+}
+
+.overlay {
+  position: relative;
+  height: 100%;
+}
+
+.hero-gif {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+}
+
+.hero-gif.active {
+  opacity: 1;
+  z-index: 2;
+}
+
+.dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 3;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.5);
+  transition: background 0.3s;
+}
+
+.dot.active {
+  background: white;
+}
+
+
+/* Genel içerik */
+section {
+  padding: 80px 10%;
+  text-align: center;
+}
+h2 {
+  color: crimson;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+p {
+  color: #bbb;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: auto;
+}
+
+#story {
+  background: black;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.story-content {
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.7;
+  font-size: 1.1rem;
+}
+
+#music-btn {
+  display: block;
+  margin: 30px auto 0 auto;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+#music-btn:hover {
+  background: crimson;
+}
+
+
+/* Silahlar ve Arabalar */
+.weapons-grid, .cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+.weapon-card, .car-card {
+  background: #111;
+  border-radius: 10px;
+  padding: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.weapon-card:hover, .car-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px crimson;
+}
+.weapon-card img, .car-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Sözler */
+.quotes {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 800px;
+  margin: 40px auto;
+}
+blockquote {
+  font-style: italic;
+  color: #ccc;
+  border-left: 4px solid crimson;
+  padding-left: 15px;
+  transition: transform 0.3s;
+}
+blockquote:hover {
+  transform: translateX(10px);
+  color: #fff;
+}
+
+/* 🖼Galeri */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+.grid img {
+  width: 100%;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+.grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background: #111;
+  text-align: center;
+  padding: 20px;
+  color: #777;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header { flex-direction: column; }
+  nav a { margin: 10px; }
+  #hero { height: 70vh; }
+}

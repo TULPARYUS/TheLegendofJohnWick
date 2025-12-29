@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Legend of John Wick</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <h1>THE LEGEND OF JOHN WICK</h1>
+    <nav>
+      <a href="#story">Hikayesi</a>
+      <a href="#weapons">Silahları</a>
+      <a href="#cars">Arabaları</a>
+      <a href="#quotes">Sözleri</a>
+      <a href="#gallery">Galeri</a>
+    </nav>
+  </header>
+
+  <!-- Hero (sadece GIF) -->
+<section id="hero">
+  <div class="overlay">
+    <img src="images/wick1.gif" alt="John Wick 1" class="hero-gif active">
+    <img src="images/wick2.gif" alt="John Wick 2" class="hero-gif">
+    <img src="images/wick3.gif" alt="John Wick 3" class="hero-gif">
+  </div>
+
+  <div class="dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+</section>
+
+  <!-- Hikaye -->
+  <section id="story">
+    <h2>Hikayesi</h2>
+    <p>John Wick, suç dünyasında adı fısıltıyla anılan, disiplin, sessizlik ve ölümcül verimlilikle tanınan efsanevi bir suikastçıdır.
+Yıllar boyunca sayısız görev tamamlamış, kendi kanunlarıyla yaşayan bir gölge olmuştur.
+Ancak bir kadına — Helen’e — âşık olduğunda, karanlık dünyayı ardında bırakmaya karar verir.
+Sevgi, onun için tek kurtuluş yoludur.
+
+Helen’in ölümünden sonra, ona bıraktığı son hediye olan küçük köpek Daisy, John’un hayata tutunduğu tek şeydir.
+Fakat geçmiş, kolay kolay bırakmaz.
+Bir gece, eski dünyanın kibirli bir çocuğu, John’un evine girer, arabasını çalar ve Daisy’yi öldürür.
+
+O an, gömülü kalmış bir fırtına yeniden uyanır.
+Artık o sadece bir adam değildir —
+o, ‘Baba Yaga’dır.
+
+John Wick yeniden sahneye çıkar; sessiz, metodik ve durdurulamaz.
+Her kurşun bir cevap, her adım bir intikam yeminidir.
+Continental Otel’in kuralları arasında bile onun adı saygıyla, korkuyla anılır.
+
+Onun dünyasında merhamet yoktur, sadece sonuç vardır.
+Ve herkesin öğrendiği bir gerçek vardır:
+John Wick’e zarar verirsen, kefeni kendin kazarsın.</p>
+  </section>
+
+    <!-- Arka plan müziği -->
+  <audio id="bg-music" loop>
+    <source src="audio/johnwick-theme.mp3" type="audio/mpeg">
+  </audio>
+
+  <button id="music-btn">🎧 Müziği Aç</button>
+</section>
+
+  <!-- Silahlar -->
+  <section id="weapons">
+    <h2>Silahları</h2>
+    <div class="weapons-grid">
+      <div class="weapon-card">
+        <img src="images/gun1.png" alt="HK P30L">
+        <h3>HK P30L</h3>
+        <p>John Wick’in imza tabancası. Hızlı, hassas ve ölümcül.</p>
+      </div>
+      <div class="weapon-card">
+        <img src="images/shotgun.png" alt="Benelli M4">
+        <h3>Benelli M4</h3>
+        <p>Yakın mesafede etkili, pompalı tüfek.</p>
+      </div>
+      <div class="weapon-card">
+        <img src="images/rifle.png" alt="Taran Tactical Rifle">
+        <h3>Taran Tactical Rifle</h3>
+        <p>Uzun menzilli savaşlarda kullanılan özel yapım tüfek.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Arabalar -->
+  <section id="cars">
+    <h2>Arabaları</h2>
+    <div class="cars-grid">
+      <div class="car-card">
+        <img src="images/mustang.jpg" alt="Ford Mustang Boss 429">
+        <h3>Ford Mustang Boss 429</h3>
+        <p>1969 model klasik. Güç, stil ve öfke bir arada.</p>
+      </div>
+      <div class="car-card">
+        <img src="images/charger.jpg" alt="Dodge Charger SXT">
+        <h3>Dodge Charger SXT</h3>
+        <p>Hızlı kaçışlar için ideal, kaslı ve karanlık bir canavar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- John Wick Sözleri -->
+  <section id="quotes">
+    <h2>John Wick Sözleri</h2>
+    <div class="quotes">
+      <blockquote>“People Keep Asking If I'm Back, And I Haven't Really Had An Answer. But Now, Yeah! I'm Thinking I'm Back!”</blockquote>
+      <blockquote>“You Want A War Or Do You Wanna Just Give Me A Gun?.”</blockquote>
+      <blockquote>“Tell Them All. Whoever Comes, Whoever It Is, I'll Kill Them. I'll Kill Them All.”</blockquote>
+      <blockquote>“Guns. Lots Of Guns.”</blockquote>
+      <blockquote>“It Wasn't Just A Puppy.”</blockquote>
+      <blockquote>“Consequences.”</blockquote>
+    </div>
+  </section>
+
+  <!-- Galeri -->
+  <section id="gallery">
+    <h2>Galeri</h2>
+    <div class="grid">
+      <img src="images/jw1.jpg" alt="">
+      <img src="images/jw2.jpg" alt="">
+      <img src="images/jw3.jpg" alt="">
+      <img src="images/jw4.jpg" alt="">
+    </div>
+  </section>
+
+  <footer>
+    <p></p>
+  </footer>
+
+</body>
+</html>
+
+<script>
+const gifs = document.querySelectorAll('.hero-gif');
+const dots = document.querySelectorAll('.dot');
+let index = 0;
+
+function showNextGif() {
+  gifs[index].classList.remove('active');
+  dots[index].classList.remove('active');
+
+  index = (index + 1) % gifs.length;
+
+  gifs[index].classList.add('active');
+  dots[index].classList.add('active');
+}
+
+setInterval(showNextGif, 2500);
+
+const music = document.getElementById("bg-music");
+const btn = document.getElementById("music-btn");
+let playing = false;
+
+btn.addEventListener("click", () => {
+  if (!playing) {
+    music.play();
+    btn.textContent = "🔇 Müziği Kapat";
+  } else {
+    music.pause();
+    btn.textContent = "🎧 Müziği Aç";
+  }
+  playing = !playing;
+});
+</script>
